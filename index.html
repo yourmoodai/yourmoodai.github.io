@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf8f0">
-  <meta name="description" content="Your Mood, Inc. builds open source tools that give people control over what they share with AI and what stays on their computer.">
+  <meta name="description" content="Your Mood, Inc. builds software to help people choose what they share with AI. Meet Savior, a local prompt filter in development.">
   <link rel="canonical" href="https://yourmood.ai/">
   <link rel="stylesheet" href="style.css">
-  <title>Your Mood, Inc. — Open source tools for personal agency</title>
+  <title>Your Mood, Inc. — Privacy tools for AI</title>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -19,17 +19,18 @@
     <section class="hero" aria-labelledby="headline">
       <div>
         <p class="label">Your Mood, Inc.</p>
-        <h1 id="headline">Your words.<br>Your machine.<br><em>Your choice.</em></h1>
-        <p class="intro">We build open source tools that give you more control over how you use AI, from the words you send to the processing that stays on your computer.</p>
+        <h1 id="headline">What do you<br>want AI<br><em>to know?</em></h1>
+        <p class="intro">We make tools that help you choose what you share with AI when you write code.</p>
         <a class="button" href="#work">Explore our work <span aria-hidden="true">↓</span></a>
       </div>
       <div class="print" aria-hidden="true"><div class="orbit one"></div><div class="orbit two"></div><div class="orbit three"></div></div>
     </section>
     <section class="row" id="work" aria-labelledby="project">
       <div><p class="label">Our work</p><h2 id="project">Savior</h2></div>
-      <div class="details"><h3>Keep your mood to yourself.</h3>
-        <p>Savior is an open source local filter for emotional privacy in AI prompts, built for Claude Code and a standalone local proxy. Its first-release design masks profanity and edits incidental commentary on your machine while keeping your facts, urgency, criticism, and instructions intact.</p>
-        <p>After setup, inference runs offline on your computer and full-text history is off by default. Savior is currently in development—you can try local span replacement from source today.</p>
+      <div class="details"><h3>A local prompt filter for Claude Code</h3>
+        <p>You might want help with a failing test without sharing how frustrated you are. Savior can replace words like “damn” on your computer before Claude Code sends your prompt.</p>
+        <p>Savior is in development. You can build it from source and inspect edits in Claude Code. Your AI service still receives the submitted text and may associate it with your account.</p>
+        <p>The current source is available under <a href="https://github.com/yourmoodai/savior/blob/main/LICENSE">AGPL-3.0-or-later</a>. <a href="https://savior.yourmood.ai/assurance/">See what Savior covers</a>.</p>
         <p><a href="https://savior.yourmood.ai">Visit savior.yourmood.ai <span aria-hidden="true">↗</span></a> · <a href="https://github.com/yourmoodai/savior">Source on GitHub <span aria-hidden="true">↗</span></a></p>
       </div>
     </section>
